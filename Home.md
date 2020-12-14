@@ -1,1 +1,1 @@
-Welcome to the PythonProject wiki!
+Bienvenue dans ce wiki de notre projet, vous pouvez trouver notre cahier des charges dans l'onglet a droite.
