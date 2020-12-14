@@ -22,7 +22,7 @@ De Dryver Cédric
 
 
 
-## 1 Le client 👍 
+## 1 Le client : 
 
     Monsieur Daniel est un passionnée de jeux vidéos rétro et il organise
 notamment des tournois ou se défient des joueurs sur différents jeux.
