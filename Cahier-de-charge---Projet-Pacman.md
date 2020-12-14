@@ -24,7 +24,7 @@ De Dryver Cédric
 
 ## 1 Le client : 
 
-    Monsieur Daniel est un passionnée de jeux vidéos rétro et il organise
+Monsieur Daniel est un passionnée de jeux vidéos rétro et il organise
 notamment des tournois ou se défient des joueurs sur différents jeux.
 Pour organiser ces tournois, il lui arrive de devoir utiliser des versions
 modifiées des jeux pour les adapter au mode multijoueur
@@ -32,7 +32,7 @@ modifiées des jeux pour les adapter au mode multijoueur
 
 ## 2 Le projet :
 
-     Monsieur Daniel veut donc assembler ses 2 passions, notamment avec
+Monsieur Daniel veut donc assembler ses 2 passions, notamment avec
 un jeu qu’il affectionne tout particulièrement : Pac-Man. Il aimerait donc
 un Pac-Man en duel sur le même ordinateur afin de simplifier le cout de ses
 tournois.
@@ -47,7 +47,7 @@ a la fois !
 
 ## 3 Les objectifs :
 
-    L’objectif du client est d’avoir une application fonctionnelle qui permet
+L’objectif du client est d’avoir une application fonctionnelle qui permet
 a deux utilisateur de se défier entre eux pour faire le plus gros score sur Pac
 Man, avec un système de meilleur score, mais aussi avec un mode solo afin
 de s’entrainer.
@@ -60,7 +60,7 @@ de s’entrainer.
 
 ## 5 Cible/Utilisateurs : 
 
-     La version multijoueurs finale est destinée aux joueurs qui souhaiteront
+La version multijoueurs finale est destinée aux joueurs qui souhaiteront
 s’affronter dessus dans le cadre de tournois ou pour déterminer qui d’entre
 eux est le meilleur joueur
 
