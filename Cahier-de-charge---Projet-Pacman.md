@@ -6,7 +6,7 @@ De Dryver Cédric
 ***
 
 
-### Table des matières
+# Table des matières
 ## 1 Le client 
 ## 2 Le projet 
 ## 3 Les objectifs 
