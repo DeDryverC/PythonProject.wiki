@@ -90,14 +90,18 @@ web devra afficher les meilleurs score et les scores du joueur quand il
 a recherché son nom dans un filtre. Il pourra de même comparer son
 score avec d’autre joueur.
 8. Dans le menu principal, il devra y avoir plusieurs fonctionnalités :
+
 a) Une fonctionnalité mode de jeu, un choix de carte et le lancement
 d’une partie.
+
 (b) Une seconde fonctionnalité qui permettra de montrer les
 meilleurs score si le joueur s’est bien authentifié lors de la partie ou
 il a réalisé son meilleur score. Le bouton ouvrira une page python
 dans l’application qui va répertorier les meilleurs score avec un onglet pour trouver son pseudo et un outil de comparaison de
 score avec les autres joueurs.
+
 (c) Et un dernier bouton qui ouvrira un menu d’option pour le son.
+
 9. Les touches pour le contrôle du PacMan du joueur 1 devront être
 différentes de celles du joueur 2 mais elles doivent être User-Friendly
 et être assez simple a la prise en main. .
