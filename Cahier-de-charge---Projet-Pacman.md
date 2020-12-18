@@ -5,23 +5,6 @@ De Dryver Cédric
 
 ***
 
-
-# Table des matières
-## 1 Le client 
-## 2 Le projet 
-## 3 Les objectifs 
-## 4 Intervenants
-## 5 Cible/Utilisateurs 
-## 6 Demandes fonctionnelles
-## 7 Charte graphique et ergonomique 
-## 8 Enveloppe budgétaire 
-## 9 Planification et organisation 
-## 10 Contraintes 
-## 11 Diagramme UML 
-## 12 Architecture Hardware Software
-
-
-
 ## 1 Le client : 
 
 Monsieur Daniel est un passionnée de jeux vidéos rétro et il organise
