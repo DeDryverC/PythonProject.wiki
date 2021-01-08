@@ -1,1 +1,1 @@
-Bienvenue dans ce wiki de notre projet, vous pouvez trouver notre cahier des charges dans l'onglet a droite.
+Bienvenue dans ce wiki de notre projet, vous trouverez les différentes explication de l'organisation du projet dans l'onglet a droite.
