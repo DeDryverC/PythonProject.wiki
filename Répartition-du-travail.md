@@ -4,13 +4,13 @@
   * init_win()
   * game_won()
   * game_lost()
-  * starting multi_game()
   * menu_exit()
 *MenuGen.py()
 * ScoreCount.py
 ## Andréas
 * main.py:
--life_lost()
+  * life_lost()
+  * starting multi_game()
 * MovingEntities.py
 
 ## En commun
